@@ -6,7 +6,7 @@ Eight years in private security (Securitas — mobile patrol, nuclear facility s
 
 #### What I'm building
 
-- 🍄 **[Mycel](https://github.com/getmycel/mycel)** — a self-hosted, Typst-native workspace for notes and documents. A block editor where every page is a plain `.typ` file, with live preview, Typst Universe templates and offline storage. Runs in the browser (Typst in WebAssembly), on the desktop (Tauri 2) and on Android. Its libraries live in [mycel-core](https://github.com/getmycel/mycel-core) (MIT/Apache-2.0).
+- 🍄 **[Mycel](https://github.com/getmycel/mycel)** — a self-hosted, Typst-native workspace for notes and documents. A block editor where every page is a plain `.typ` file, with live preview, Typst Universe templates and offline storage. Runs in the browser (Typst in WebAssembly) and on the desktop ([Native Shell](https://github.com/longbridge/nsh)). Its libraries live in [mycel-core](https://github.com/getmycel/mycel-core) (MIT/Apache-2.0).
 - 📺 **[Kastio](https://github.com/Snoozyman/kastio)** — cast an Android phone, a Linux desktop or a Mac to an LG webOS TV, screen and sound, over your own Wi-Fi. No account, no cloud. Written in Rust, on the [AUR](https://aur.archlinux.org/packages/kastio) too.
 - 💡 **[Glimmer](https://github.com/Snoozyman/glimmer)** — control WiZ smart bulbs from any device on your network, with no cloud account or internet connection. A Rust core with a Vue interface, running as a web server (or Docker image), a desktop app and an Android app.
 
